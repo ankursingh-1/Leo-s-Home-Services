@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    
+    <title>Leo's Home Service</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="top-left">
+                <span>Trusted Home Services in Hyderabad</span>
+            </div>
+            <div class="top-right">
+                <a href="tel:+916309539535">
+                    <i class="fa-solid fa-phone"></i> +91 6309539535
+                </a>
+                <a href="mailto:leoshomeserviceshyd@gmail.com">
+                    <i class="fa-solid fa-envelope"></i> leoshomeserviceshyd@gmail.com
+                </a>                
+            </div>
+        </div>
+    </div>
+    
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-3">
+                <img src="Image/Logo.jpg" class="logo-img" alt="Logo">
+                <div class="brand-text">
+                    <span>Leo's Home Service</span>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="pestcontrol.html">Pest Control</a></li>
+                            <li><a class="dropdown-item" href="painting.html">Painting</a></li>
+                            <li><a class="dropdown-item" href="interior.html">Interior</a></li>
+                            <li><a class="dropdown-item" href="waterproofing.html">Waterproofing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="contact-hero">
+        <div class="container text-center hero-content">
+            <h1>Contact Us</h1>
+            <p>
+                Talk to our experts for professional home services.
+            </p>
+        </div>
+    </section>
+
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+
+                <!-- Contact Details -->
+                <div class="col-lg-5">
+                    <div class="contact-box">
+                        <h2 class="section-title mb-5">
+                            Get In Touch
+                        </h2>
+
+                        <a id="callLink" class="info-box contact-link">
+                            <div class="icon">📞</div>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p id="phoneText"></p>
+                            </div>
+                        </a>
+                        <a id="mailLink" class="info-box contact-link">
+                            <div class="icon">✉</div>
+                            <div>
+                                <h5>Email</h5>
+                                <p id="mailText"></p>
+                            </div>
+                        </a>
+                        <a id="waLink" class="info-box contact-link">
+                            <div class="icon">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h5>WhatsApp</h5>
+                                <p>Chat With Us</p>
+                            </div>
+                        </a>
+                        <div class="info-box">
+                            <div class="icon">📍</div>
+                            <div>
+                                <h5>Address</h5>
+                                <p>Opposite Esi Bus Stop,<br>
+                                Sanath Nagar,<br>
+                                Hyderabad - 500038</p>
+                            </div>
+                        </div>
+                        <div class="contact-note">
+                            Mon-Sat • 9AM - 7PM
+                        </div>
+                    </div>
+                </div>
+                <!-- Form -->
+                <div class="col-lg-7">
+                    <div class="form-box">
+                        <h2 class="section-title mb-4">
+                            Request Free Quote
+                        </h2>
+                        <form id="quoteForm">
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <input id="name" type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input id="mobile" type="tel" class="form-control" placeholder="Phone Number"
+                                        required>
+                                </div>
+                                <div class="col-12">
+                                    <input id="email" type="email" class="form-control" placeholder="Email Address">
+                                </div>
+                                <div class="col-12">
+                                    <select id="service" class="form-control">
+                                        <option>Pest Control</option>
+                                        <option>Painting</option>
+                                        <option>Interior</option>
+                                        <option>Waterproofing</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <textarea id="message" rows="5" class="form-control"
+                                        placeholder="Your Message"></textarea>
+                                </div>
+                                <div class="col-12 d-flex gap-3 flex-wrap">
+                                    <button type="submit" class="btn btn-brand">
+                                        Send via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Brand -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-brand-box">
+                        <h3>Leo's Home Service</h3>
+                        <p>
+                            Your trusted experts for pest control, painting,
+                            waterproofing and premium interior solutions.
+                        </p>
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="pestcontrol.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Reach Us -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Reach Us</h5>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <p>+91 6309539535</p>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉</span>
+                            <p>leoshomeserviceshyd@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <p>
+                                Opposite Esi Bus Stop,<br>
+                                Sanath Nagar,<br>
+                                Hyderabad - 500038
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Location Map</h5>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d10161.246740211884!2d78.4285785436092!3d17.451722954027296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sOpposite%20Esi%20Bus%20Stop%2C%20Sanath%20Nagar%2C%20Hyderabad%20-%20500038!5e0!3m2!1sen!2sin!4v1777532704770!5m2!1sen!2sin "width=" 100%" height="180" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-bar">
+            © 2026 Leo's Home Service • All Rights Reserved • Designed by Creative Technology
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const phone = "6309539535";
+        const email = "leoshomeserviceshyd@gmail.com";
+        document.getElementById("phoneText").innerText = phone;
+        document.getElementById("mailText").innerText = email;
+        document.getElementById("callLink").href = `tel:+91${phone}`;
+        document.getElementById("mailLink").href = `mailto:${email}?subject=Service Inquiry`;
+        document.getElementById("waLink").href = `https://wa.me/91${phone}?text=Hello I need information about your services`;
+        document.getElementById("quoteForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            let name = document.getElementById("name").value;
+            let mobile = document.getElementById("mobile").value;
+            let service = document.getElementById("service").value;
+            let message = document.getElementById("message").value;
+            let text = `Hello Leo's Home Service
+            Name: ${name}
+            Phone: ${mobile}
+            Service: ${service}
+            Requirement:
+            ${message}`;
+            window.open(`https://wa.me/91${phone}?text=${encodeURIComponent(text)}`, "_blank"
+            );
+            this.reset();
+        });
+    </script>
+
+    <a href="tel:+916309539535" class="call-float">📞</a>
+    <a href="https://wa.me/916309539535" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>

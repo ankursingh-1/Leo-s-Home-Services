@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Leo's Home Service offers pest control, painting, waterproofing and interior services in Hyderabad with trusted professionals." />
+    <meta name="keywords"
+        content="pest control, painting services, waterproofing, interior design, home services Hyderabad" />
+    <meta name="author" content="Leo's Home Service" />
+
+    <title>Leo's Home Service</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS folder se link -->
+    <link rel="stylesheet" href="assets/style.css">
+
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="top-left">
+                <span>Trusted Home Services in Hyderabad</span>
+            </div>
+            <div class="top-right">
+                <a href="tel:+916309539535">
+                    <i class="fa-solid fa-phone"></i> +91 6309539535
+                </a>
+                <a href="mailto:leoshomeserviceshyd@gmail.com">
+                    <i class="fa-solid fa-envelope"></i> leoshomeserviceshyd@gmail.com
+                </a>                
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-3">
+                <img src="Image/Logo.jpg" class="logo-img" alt="Leo logo">
+                <div class="brand-text">
+                    <span>Leo's Home Service</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#services" data-bs-toggle="dropdown">Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="pestcontrol.html">Pest Control</a></li>
+                            <li><a class="dropdown-item" href="painting.html">Painting</a></li>
+                            <li><a class="dropdown-item" href="interior.html">Interior</a></li>
+                            <li><a class="dropdown-item" href="waterproofing.html">Waterproofing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000"
+            data-bs-pause="false">
+
+            <div class="carousel-inner">
+
+                <!-- 1. Pest Control -->
+                <div class="carousel-item active">
+                    <div class="hero-slide"
+                        style="background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://img.freepik.com/premium-photo/pest-control-hd-image-stock-images-pest-control-hd-image-stock-photo_1012565-47567.jpg') center/cover;">
+                        <div class="container text-center text-white">
+                            <h1 class="fw-bold display-4">Pest Control Services</h1>
+                            <p class="lead">Safe & Effective Pest Removal for Home & Office</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Painting --> 
+                <div class="carousel-item">
+                    <div class="hero-slide"
+                        style="background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://mavpaint.com/wp-content/uploads/2024/10/professional-painting-services-1080x675.jpg') center/cover;">
+                        <div class="container text-center text-white">
+                            <h1 class="fw-bold display-4">Professional Painting</h1>
+                            <p class="lead">Modern Interior & Exterior Wall Finishes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Interior -->
+                <div class="carousel-item">
+                    <div class="hero-slide"
+                        style="background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1400&auto=format&fit=crop') center/cover;">
+                        <div class="container text-center text-white">
+                            <h1 class="fw-bold display-4">Interior Design</h1>
+                            <p class="lead">Elegant & Stylish Home Interior Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Waterproofing -->
+                <div class="carousel-item">
+                    <div class="hero-slide"
+                        style="background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('https://www.gothicconstructionllc.com/wp-content/uploads/2024/09/How-to-Repair-a-Flat-Roof-1-1024x708.jpg') center/cover;">
+                        <div class="container text-center text-white">
+                            <h1 class="fw-bold display-4">Waterproofing Solutions</h1>
+                            <p class="lead">Leak Protection & Long-lasting Terrace Safety</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Leo's Home Service provides trusted and professional home maintenance solutions with expert staff
+                        and premium materials. We specialize in pest control, wall painting, waterproofing, and elegant
+                        interior work designed to protect and beautify your home.</p>
+                    <p>Our focus is quality service, affordable pricing, and long-lasting results.</p>
+                </div>
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop"
+                        class="img-fluid rounded-4 shadow" alt="about">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Our Services</h2>
+            <div class="row g-4">
+                <!-- Pest Control -->
+                <div class="col-md-3">
+                    <a href="pestcontrol.html" class="service-link">
+                        <div class="card service-card p-4 h-100 text-center">
+                            <div class="icon-box-img">
+                                <img src="https://media.istockphoto.com/id/1337341852/photo/shot-of-a-man-in-a-hazmat-suit-using-a-chemical-sprayer-to-sanitise-a-garage-door.jpg?s=612x612&w=0&k=20&c=sI2UCav212niuomXt-59g2iE7gZti_8uVMRRsVT8PDo="
+                                    alt="Pest Control">
+                            </div><br>
+                            <h5>Pest Control</h5>
+                            <p>Safe and effective pest removal for homes and offices.</p>
+                        </div>
+                    </a>
+                </div>
+                <!-- Painting -->
+                <div class="col-md-3">
+                    <a href="painting.html" class="service-link">
+                        <div class="card service-card p-4 h-100 text-center">
+                            <div class="icon-box-img">
+                                <img src="https://www.7cpm.com.au/wp-content/uploads/2024/04/house-painting-techniques-7CPM.jpg"
+                                    alt="Painting">
+                            </div><br>
+                            <h5>Painting</h5>
+                            <p>Interior and exterior premium painting with modern finishes.</p>
+                        </div>
+                    </a>
+                </div>
+                <!-- Interior -->
+                <div class="col-md-3">
+                    <a href="interior.html" class="service-link">
+                        <div class="card service-card p-4 h-100 text-center">
+                            <div class="icon-box-img">
+                                <img src="https://images.livspace-cdn.com/w:3840/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/ond-1634120396-Obfdc/jfm-2024-1704560007-SGQ6F/existing-real-home-assets-1704643706-yeqEk/march-1710935506-Ifokf/wallpaper-1710936811-XCRpJ/7-1710936830-0a491.jpg"
+                                    alt="Interior">
+                            </div><br>
+                            <h5>Interior</h5>
+                            <p>Beautiful home interior solutions for every room.</p>
+                        </div>
+                    </a>
+                </div>
+                <!-- Waterproofing -->
+                <div class="col-md-3">
+                    <a href="waterproofing.html" class="service-link">
+                        <div class="card service-card p-4 h-100 text-center">
+                            <div class="icon-box-img">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.o8DFNl_u8ukdungo95Z59QHaE7?r=0&w=2048&h=1365&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                    alt="Waterproofing">
+                            </div><br>
+                            <h5>Waterproofing</h5>
+                            <p>Leak protection and terrace waterproofing services.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-5 gallery">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">Gallery</h2>
+            <div class="row g-4">
+                <div class="col-md-4"><img class="img-fluid w-100"
+                        src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=800&auto=format&fit=crop">
+                </div>
+                <div class="col-md-4"><img class="img-fluid w-100"
+                        src="https://media.istockphoto.com/photos/exterminator-in-work-picture-id1090663984?k=20&m=1090663984&s=612x612&w=0&h=wI--MK6b1RJKPTT2n6GPUJrhBpY3jbQ1IMe_OfmLo4M=">
+                </div>
+                <div class="col-md-4"><img class="img-fluid w-100"
+                        src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=800&auto=format&fit=crop">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto">
+                    <div class="p-4 contact-box shadow-sm">
+                        <h2 class="section-title text-center mb-4">Contact Us</h2>
+                        <form id="whatsappForm">
+                            <input type="text" id="name" class="form-control mb-3" placeholder="Your Name" required>
+                            <input type="text" id="phone" class="form-control mb-3" placeholder="Phone Number" required>
+                            <textarea id="service" class="form-control mb-3" rows="4" placeholder="Service Requirement"
+                                required></textarea>
+                            <button type="submit" class="btn btn-brand w-100">Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Brand -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-brand-box">
+                        <h3>Leo's Home Service</h3>
+                        <p>
+                            Your trusted experts for pest control, painting,
+                            waterproofing and premium interior solutions.
+                        </p>
+                        <!-- <div class="footer-badges">
+                            <span>Pest Control</span>
+                            <span>Painting</span>
+                            <span>Interior</span>
+                            <span>Waterproofing</span>
+                        </div> -->
+                    </div>
+                </div>
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="pestcontrol.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Reach Us -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Reach Us</h5>
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <p>+91 6309539535</p>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉</span>
+                            <p>leoshomeserviceshyd@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <p>
+                                Opposite Esi Bus Stop,<br>
+                                Sanath Nagar,<br>
+                                Hyderabad - 500038
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Location Map</h5>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d10161.246740211884!2d78.4285785436092!3d17.451722954027296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sOpposite%20Esi%20Bus%20Stop%2C%20Sanath%20Nagar%2C%20Hyderabad%20-%20500038!5e0!3m2!1sen!2sin!4v1777532704770!5m2!1sen!2sin "
+                        width=" 100%" height="180" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-bar">
+            © 2026 Leo's Home Service • All Rights Reserved • Designed by Creative Technology
+        </div>
+    </footer>
+
+    <a href="tel:+916309539535" class="call-float">📞</a>
+    <a href="https://wa.me/916309539535" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("whatsappForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            let name = document.getElementById("name").value;
+            let phone = document.getElementById("phone").value;
+            let service = document.getElementById("service").value;
+            let message = `Hello Leo's Home Service
+            Name: ${name}
+            Phone: ${phone}
+            Requirement: ${service}`;
+            let url = "https://wa.me/916309539535?text=" + encodeURIComponent(message);
+            window.open(url, "_blank");
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
